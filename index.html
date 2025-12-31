@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>clbc — private wealth dashboard</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "segoe ui", tahoma, sans-serif;
+      background: linear-gradient(135deg, #0b0f1a, #141a2e);
+      color: #eaeaf0;
+    }
+    header {
+      padding: 30px;
+      text-align: center;
+      background: rgba(0,0,0,0.3);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    header h1 {
+      margin: 0;
+      letter-spacing: 4px;
+      font-size: 36px;
+    }
+    header p {
+      opacity: 0.8;
+      margin-top: 8px;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: rgba(255,255,255,0.06);
+      border-radius: 16px;
+      padding: 25px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 18px;
+      letter-spacing: 1px;
+      opacity: 0.9;
+    }
+    .value {
+      font-size: 32px;
+      margin-top: 15px;
+      color: #7df9ff;
+    }
+    footer {
+      text-align: center;
+      padding: 25px;
+      opacity: 0.6;
+      font-size: 13px;
+    }
+    .badge {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 6px 12px;
+      border-radius: 20px;
+      background: rgba(125,249,255,0.15);
+      color: #7df9ff;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>clbc</h1>
+    <p>confidential lifestyle & balance console</p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>total net worth</h2>
+      <div class="value">$847,320,900</div>
+      <span class="badge">ultra private</span>
+    </div>
+
+    <div class="card">
+      <h2>liquid assets</h2>
+      <div class="value">$214,500,000</div>
+      <span class="badge">multi-currency</span>
+    </div>
+
+    <div class="card">
+      <h2>investments</h2>
+      <div class="value">$512,780,400</div>
+      <span class="badge">global</span>
+    </div>
+
+    <div class="card">
+      <h2>luxury holdings</h2>
+      <div class="value">17 properties</div>
+      <span class="badge">confidential</span>
+    </div>
+  </div>
+
+  <footer>
+    this website is a fictional parody for entertainment purposes only.<br>
+    clbc is not a real bank or financial institution.
+  </footer>
+
+</body>
+</html>
